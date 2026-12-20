@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+:root{--pink:#ff00df;--violet:#8e2bff;--cyan:#76f6ff;--ink:#160b27}
+*{box-sizing:border-box}html{min-height:100%;}body{margin:0;min-height:100vh;color:var(--ink);font-family:'Press Start 2P',monospace;background:#111;}
+a{color:inherit;text-decoration:none}a:hover{color:#ff00d9;text-shadow:2px 2px #00eaff}
+.home{background:#100018 url('assets/vaporwave-grid.jpg') center center/cover fixed no-repeat;display:grid;place-items:center;padding:34px 16px;}
+.home-wrap{width:min(1240px,99vw);text-align:center}
+
+.poster-frame{position:relative;background:#fff;border:12px solid #fff;box-shadow:0 0 0 3px #d8d8e8,0 16px 50px #000b;overflow:hidden;aspect-ratio:1.16/1;width:100%;}
+.poster-frame video{display:block;width:100%;height:100%;object-fit:cover}
+.home-links{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:min(58%,560px);padding:16px 12px;background:transparent;border:0;box-shadow:none;text-align:center;display:grid;gap:16px;font-size:clamp(12px,2vw,20px);line-height:1.8;text-shadow:1px 1px 0 #fff,3px 3px 0 #ff00df;}
+.home-links a{display:block;padding:-5px 2px;color:#160b27;}
+.subpage{background:#70b9fa url('assets/sky-hills.gif') center center/cover fixed no-repeat;display:flex;flex-direction:column;align-items:center;padding:22px 14px 40px;}
+.site-nav{width:min(100%,1000px);display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.site-nav a{background:#fff;border:3px solid #d9c9e9;padding:10px 12px;font-size:9px;line-height:1.6;box-shadow:4px 4px #a000b9}
+.page-title{font-size:clamp(13px,2.4vw,20px);line-height:1.7;text-align:center;background:#fff;padding:14px 18px;margin:0 0 18px;border:4px solid #e8dff1;box-shadow:5px 5px #a000b9;max-width:95vw}
+.computer-stage{position:relative;width:min(900px,97vw);aspect-ratio:1/1;display:grid;place-items:center;filter:drop-shadow(0 14px 18px #0008)}
+.computer-stage video{width:100%;height:100%;object-fit:contain}
+.screen-copy{position:absolute;left:17%;top:14%;width:66%;height:43%;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;overflow:auto;color:#24133b;font-family:'Press Start 2P',monospace;font-size:clamp(7px,1.5vw,11px);line-height:1.7;text-shadow:0 1px #fff}
+.screen-copy p{margin:0;max-width:100%}
+.page-note{margin-top:8px;max-width:680px;background:rgba(255,255,255,.9);padding:14px 18px;border:3px solid #d9c9e9;font-size:9px;line-height:1.8;text-align:center}
+@media(max-width:520px){.home{padding:10px 5px}.home-wrap{width:100%}.poster-frame{border-width:5px}.home-links{width:76%;padding:8px 4px;gap:7px;font-size:clamp(10px,3vw,14px)}.site-nav a{font-size:7px;padding:8px}.computer-stage{width:98vw}.screen-copy{padding:5px;font-size:7px}}
